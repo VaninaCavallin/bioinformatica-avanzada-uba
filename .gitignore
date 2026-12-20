@@ -1,0 +1,34 @@
+# Datos y resultados: se regeneran corriendo los notebooks
+datos/
+data/
+resultados/
+*.csv
+*.vcf
+*.sam
+*.bam
+*.bai
+*.fasta
+*.fa
+*.pdb
+*.cif
+*.tar.xz
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# TP final: no se publica hasta cerrarlo
+TP9_Machine_Learning_variantes_Hb.ipynb
